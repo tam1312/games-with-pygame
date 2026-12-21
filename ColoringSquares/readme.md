@@ -4,7 +4,7 @@
 
 The objective is to avoid coloring a square with the same color as any of its horizontal or vertical neighbors. The first player to color two neighboring squares with the same color loses the round, and the opponent earns one point.
 
-<img src="ColoringSquares/gameOfSquares.jpg" width="450">
+<img src="gameOfSquares.jpg" width="450">
 
 ## Features
 - **Color selection:** Players can choose their preferred color from the paint buckets displayed on the right side of the screen.
