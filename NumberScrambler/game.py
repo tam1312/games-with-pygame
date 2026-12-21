@@ -332,7 +332,7 @@ def change_number():
     global number_spoken, yay_sound_played, yay_sound_timer_start
     global hint_visible
 
-    game_number = random.randrange(11,20)
+    game_number = random.randint(11,20)
     game_word = numbers[game_number]
 
     correct_order = list(game_word)
