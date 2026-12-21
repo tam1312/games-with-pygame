@@ -1,21 +1,15 @@
-*“Game of Squares”*
+# Coloring Squares
 
-Играта “Game of Squares”, е игра за боење на коцки, со четири бои на располагање: зелена, розeва, портокалова, и црвена. Има два играчи, играч и компјутер, а по секоја партија од играта, победникот добива по еден поен. Играта ја губи играчот кој ќе обои квадрат во иста боја со неговиот хоризонтален или вертикален сосед. 
+"Coloring Squares" is a two-player game where the player competes against the computer by coloring squares using four available colors: green, pink, orange, and red.
 
-*Функционалности:*
+The objective is to avoid coloring a square with the same color as any of its horizontal or vertical neighbors. The first player to color two neighboring squares with the same color loses the round, and the opponent earns one point.
 
-Боите се одбираат по желба, од кофичките што се наоѓаат на десната страна од екранот.
-
-Стрелката на маусот е заменета со уметничка четка, која ја менува бојата кога ќе се кликне на некоја од кофичките соодветно.
-
-Со четката можеме да обоиме било која необоена коцка, во одбраната боја, но доколку коцката веќе е обоена, не можеме да пребоиме со друга боја одозгора. 
-
-Коцките ги бојат играчот и компјутерот наизменично, а играчот секогаш ја почнува партијата прв.
-
-Кога некој ќе загуби, односно ќе обои две кофички со иста боја и хоризонтално или вертикално соседство, спротивниот играч добива поен. 
-
-Поените се прикажани над коцките за боење, и со тек на играта, после секоја партија се ажурираат.
-
-Кога ќе се изгуби партијата, играта застанува, и не можеме повеќе да боиме коцки. Исто така, имаме текст кој ни кажува дека изграта е изгубена, и одбројува 5 секунди до почетокот на новата игра.
-
-Ако за време на играта сакаме да ја рестартираме партијата, тоа можеме да го направиме со клик врз текстот “START AGAIN”.
+## Features
+- **Color selection:** Players can choose their preferred color from the paint buckets displayed on the right side of the screen.
+- **Custom mouse cursor:** The regular mouse cursor is replaced with an artistic paintbrush, which changes color whenever a different paint bucket is selected.
+- **Square coloring:** Players can use the paintbrush to color any uncolored square using their selected color. Once a square has been colored, its color cannot be changed.
+- **Alternating turns:** The player and the computer take turns coloring squares, with the player always making the first move.
+- **Winning and scoring system:** If a player colors a square with the same color as one of its horizontal or vertical neighbors, they lose the round and the opponent earns one point.
+- **Score display:** Both players' scores are displayed above the coloring grid and updated after each round.
+- **Automatic restart:** Once a round is lost, the game stops accepting moves, displays a message indicating the loss, and starts a five-second countdown before a new round begins.
+- **Manual restart:** Players can restart the current round at any time by clicking the "START AGAIN" text.
